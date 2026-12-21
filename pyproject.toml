@@ -42,3 +42,8 @@ python_version = "3.11"
 files = ["agent", "tools", "cli.py", "start.py", "tui.py"]
 strict = true
 ignore_missing_imports = true
+
+# config.py is the user's own local file: absent in CI, unannotated elsewhere.
+[[tool.mypy.overrides]]
+module = "config"
+follow_imports = "skip"

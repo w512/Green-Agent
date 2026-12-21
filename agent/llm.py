@@ -143,7 +143,9 @@ def create_provider(
     Settings attributes: API_KEY, BASE_URL, MODEL, FALLBACK_MODELS.
     """
     if settings is None:
-        import config as settings  # noqa: PLC0415
+        import config  # noqa: PLC0415
+
+        settings = config
 
     api_key = require_setting(getattr(settings, "API_KEY", None), "API_KEY")
     base_url = require_setting(getattr(settings, "BASE_URL", None), "BASE_URL")
