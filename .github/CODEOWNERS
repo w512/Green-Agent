@@ -1,0 +1,11 @@
+# Who gets review requests and findings for each part of the project.
+# The last matching line wins.
+
+*                     @w512
+
+# Model providers, configuration and dependencies
+/agent/llm.py         @zentrixon
+/tests/test_llm.py    @zentrixon
+/config.template.py   @zentrixon
+/pyproject.toml       @zentrixon
+/uv.lock              @zentrixon
